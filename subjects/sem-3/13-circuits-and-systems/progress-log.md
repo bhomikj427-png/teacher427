@@ -225,3 +225,9 @@
   `circuit-theory-and-networks-fourth-edition-wbut-2014-…_compress.pdf` →
   `books/Ghosh-Chakraborty-Circuit-Theory-and-Networks-4e-WBUT-2014.pdf`. Paths updated in
   `assignment-theorems/src/crops.py` and `assignment-theorems/README.md`.
+- `[2026-11-30]` **ETE date (learner-stated "tomorrow"): 1 Dec 2026.** Inbox triage: ETE syllabus image (6 units) → `exam-pack/SYLLABUS-ETE-2026-12.jpeg`;
+  `chat-file-template.md` → root `chat-pack-template/TEMPLATE.md` (learner-set: the only chat-file template from now on). No PYQ, hand-out, MTE paper or
+  notes past first-order transients on disk; later units sourced from Sadiku 5e ch. 7–9, 11, 14–16, 19 and Ghosh & Chakraborty ch. 7 + WBUT 2011–13 papers.
+  Building `chat-pack/cs-chat-v1.md`; checker `chat-pack/verify_cs.py` (netlist solves + s-domain comparison): 208 checks passed, 0 failed.
+- `[2026-11-30]` Built `chat-pack/cs-chat-v1.md` (16 ranked question types, ~63k chars, from `chat-pack-template/TEMPLATE.md`). Flagged book/key errors: WBUT 2011 Q4
+  current sign, WBUT 2011 MCQ (xi) cascade key, WBUT 2012 MCQ (iii) h-reciprocity sign. Where we stopped: file ready for the learner; no teaching in this session.

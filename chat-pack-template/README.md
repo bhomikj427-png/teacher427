@@ -1,15 +1,14 @@
-# chat-pack-template/ — how exam chat files ("instrV2") are made
+# chat-pack-template/ — how exam chat files are made
 
-An **instrV2 chat file** is one Markdown file that a separate chat session reads to tutor the learner
-for one exam. It holds the teaching rules, the subject's trunk idea, a ranked question bank, and verified
-answer keys. It is a delivery format, like the study packs, and it never overrides the five principles
-in `CLAUDE.md`.
+A **chat file** is one Markdown file that a separate chat session reads to tutor the learner for one exam.
+It is a delivery format, like the study packs, and it never overrides the five principles in `CLAUDE.md`.
 
 | File | Role |
 |---|---|
-| `generator-prompt.md` | **The build spec.** Fill in the subject, then follow it. Subject-agnostic. |
-| `reference-instcV2-CAP.md` | **The frozen reference** (CAP, 26 Nov 2026): the source of the 8 teaching rules, the session-switch rule and the example-flow skeleton. Never edit it; copy its structure, never its content. |
+| `TEMPLATE.md` | **The only template** (learner-set 2026-11-30). Fill every `{{…}}`, delete the comments, keep the section order and the teaching rules. |
+| `_superseded/` | The older "instrV2" generator prompt and CAP reference. **History only; never build from them**, and never copy from an existing subject's chat file. |
 
-To build one for a new subject: read `generator-prompt.md`, then follow it. Output goes to
-`subjects/<…>/<subject>/chat-pack/<subject>-instrV2.md`, with its checker script and programs beside it.
-Live state (which files exist, how far each session got) lives in each subject's `progress-log.md`, not here.
+Build: read `TEMPLATE.md`, read everything the subject has (`exam-pack/`, books, study pack, assignments), write
+`subjects/<…>/<subject>/chat-pack/<subject>-chat-v1.md`, with its checker script beside it. Every number is verified before it goes in.
+Rank the question bank by chance × marks, going from logical (least memorisation) to memory-heavy (learner-set 2026-11-30).
+Live state lives in each subject's `progress-log.md`, not here.

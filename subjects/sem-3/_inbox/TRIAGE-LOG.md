@@ -129,3 +129,6 @@
   `DSA-CPP_MTE_Sem-4_2023-24.pdf` → `PYQ-MTE-2024-Mar-EC2240.pdf` · `DSA_Assignment.pdf` → `ASSIGNMENT-DSA-50Q-question-set.pdf` · `Assignment 2.docx` → `ASSIGNMENT-A2-ECE2104-2026-10-queue-simulations.docx` ·
   `Data Structure II.pptx` → `slides-09-data-structure-II-trees-sorting-graphs.pptx`. Also removed the old `slides-08-queue-pointers-COPY.pptx` (copy of deck 8).
   **1 → `14-engineering-economics/exam-pack/`:** `Assignment 3.pdf` → `ASSIGNMENT-A3-MEE2003-2026-10.pdf`. Chat-file templates moved to root `chat-pack-template/`. `_inbox/` is empty.
+
+- `[2026-11-30]` **2 files.** `WhatsApp Image 2026-11-29 at 10.56.37 AM.jpeg` → `13-circuits-and-systems/exam-pack/SYLLABUS-ETE-2026-12.jpeg` (ECE2107 ETE syllabus, 6 units) ·
+  `chat-file-template.md` → root `chat-pack-template/TEMPLATE.md` (now the only chat-file template; the older generator prompt + CAP reference moved to `chat-pack-template/_superseded/`). `_inbox/` is empty.
