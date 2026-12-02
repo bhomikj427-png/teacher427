@@ -105,3 +105,9 @@
   a blank page came from a non-breaking table, hard-wrapped lines were rendering as mid-sentence breaks, `Q*` was turning into
   italics, and labels overlapped on the tax and EOQ figures. The .md files are unchanged and remain the source. Rebuild with `study-pack/pdf-src/build.py`.
 - [2026-11-27] Inbox triage: `Assignment 3.pdf` → `exam-pack/ASSIGNMENT-A3-MEE2003-2026-10.pdf` (MEE2003 Assignment III, due 29 Oct 2026: LCC, value analysis, risk types).
+- `[2026-12-02]` Learner request: exam chat file for MEE2003 from `chat-pack-template/TEMPLATE.md` (same as C&S). PYQs will be pasted into
+  the chat, not uploaded, so the file carries a "pasted paper" protocol. ETE date not stated. Post-MTE topics (L20–36) have no deck on disk:
+  sourced from Assignment III + standard Panneerselvam methods, numbers built and checked by `chat-pack/verify_eco.py`.
+- `[2026-12-02]` Built `chat-pack/eco-chat-v1.md` (16 ranked question types; pasted-paper protocol at the top; handoff copies pasted papers into
+  Solved papers). `verify_eco.py`: 39 checks passed, 0 failed (it caught one draft slip of mine: A3 Q6 NPV at 12% is ₹81,432.86, not 81,443).
+  Where we stopped: file ready; ETE date and paper pattern still unknown. No teaching in this session.
