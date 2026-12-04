@@ -415,3 +415,7 @@
   `rescue-3day/frozen/` (sourced, independently re-solved content) → `rescue-3day/src/content/` (teaching, answers copied
   verbatim, script-checked). Spec: `rescue-3day/SPEC.md`. New paper (Nov-2026 ETE, 2 photos) + `CAP_EndTerm_Solutions.pdf`
   received in `_inbox/`.
+- [2026-12-05] Rescue build: Day 1 PDF finished — `rescue-3day/pdf/CAP-Day1-trunk-registers-buses-control.pdf` (94 pp.):
+  how-to-use page + trunk + DE→CAP bridge, 9 topics (D1-T1…T9), 83 questions (15 openers held for Day 2), leak check 0
+  problems, 31 deck/solution crops + 27 drawn SVGs, no fallback boxes. D1-C blind re-solve: 9/9 agree. Frozen content for
+  D2-A/B/C, D3-A/B and D3-TEST complete (not yet blind-verified). Learner asked to pause after Day 1 for review.
