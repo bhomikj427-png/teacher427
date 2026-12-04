@@ -132,3 +132,4 @@
 
 - `[2026-11-30]` **2 files.** `WhatsApp Image 2026-11-29 at 10.56.37 AM.jpeg` → `13-circuits-and-systems/exam-pack/SYLLABUS-ETE-2026-12.jpeg` (ECE2107 ETE syllabus, 6 units) ·
   `chat-file-template.md` → root `chat-pack-template/TEMPLATE.md` (now the only chat-file template; the older generator prompt + CAP reference moved to `chat-pack-template/_superseded/`). `_inbox/` is empty.
+- [2026-12-04] CAP: Nov-2026 ETE (2 photos) → 11-…/exam-pack/PYQ-ETE-ECE2108-2026-11-p1/p2.jpg + .md transcription (candidate details omitted); CAP_EndTerm_Solutions.pdf → exam-pack/SOLUTION-ETE-ECE2108-2026-11.pdf

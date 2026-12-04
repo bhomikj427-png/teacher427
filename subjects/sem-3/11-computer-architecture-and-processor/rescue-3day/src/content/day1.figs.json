@@ -1,0 +1,234 @@
+{
+ "fig-functional-units": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 7 (whole diagram: Input, CPU = ALU + Control, Output, Main Memory)"
+ },
+ "fig-bc-registers": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 13 (whole page: register boxes with bit numbers + list table)"
+ },
+ "fig-common-bus": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 15 (whole Fig. 5-4 diagram)"
+ },
+ "fig-bus-select-table": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 16 (S2 S1 S0 → register table, right half)"
+ },
+ "fig-fetch-bus": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 24 (whole page: T0/T1 gates driving S2S1S0, Read, LD(AR), INR(PC), LD(IR))"
+ },
+ "fig-single-bus": {
+  "kind": "DRAW",
+  "spec": "one vertical \"internal processor bus\". Connected to the bus (each with an \"in\" arrow from the bus and an \"out\" arrow to the bus): PC, MAR, MDR, IR, Y, R0 … R(n−1), TEMP, Z. MAR has one extra arrow out of the CPU labelled \"memory address lines\". MDR has one extra two-way arrow labelled \"memory data lines\". IR has an extra arrow to a box \"instruction decoder & control logic\", which outputs \"control signals\". Y's output goes to input 1 of a 2-to-1 MUX; input 0 of the MUX is the constant \"4\"; MUX select labelled \"Select4 / SelectY\". MUX output → ALU input A; bus → ALU input B; ALU control lines \"Add, Sub, …\"; ALU output → Z; Z output → bus."
+ },
+ "fig-rtl-transfer": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 14 (bottom-right block diagram: Control Circuit → P → Load of R2, R1 → R2 n lines, Clock)"
+ },
+ "fig-rtl-symbols": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 15 (symbol table + \"n(n−1) lines\" bullets)"
+ },
+ "fig-mux-bus": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 16 (bottom-left: four 4 × 1 MUX bus for registers A–D)"
+ },
+ "fig-tsb-line": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 16 (bottom-right: three-state buffer symbol + \"Bus line with three-state buffers\" with 2 × 4 decoder)"
+ },
+ "fig-dest-decoder": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 16 (top-right: bus lines → R0–R3, 2 × 4 decoder on Load)"
+ },
+ "fig-memory-unit": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 17 (right half: memory unit, address register, buffer register, read/write)"
+ },
+ "fig-tsb-4reg": {
+  "kind": "DRAW",
+  "spec": "four boxes \"Register R0\" … \"Register R3\" stacked on the left; from each a 4-line arrow (slash, \"4\") into one three-state buffer triangle; control input of the buffer from R0 labelled D0, R1 → D1, R2 → D2, R3 → D3. All four buffer outputs join one thick vertical \"4-line common bus\"; from the bus an arrow \"to inputs of R0–R3 (LD)\". At right a box \"2 × 4 decoder\" with inputs S1, S0, enable E and outputs D0–D3. Below: detail \"bus line 0\": R0(0), R1(0), R2(0), R3(0) each into a buffer controlled by D0, D1, D2, D3, all outputs joined to the line \"Bus line 0\". Caption: \"each triangle = 4 buffers, 16 in total\". (Matches Nov-2026 solution B1 figure.)"
+ },
+ "fig-exchange": {
+  "kind": "DRAW",
+  "spec": "two boxes \"R1 (n-bit)\" and \"R2 (n-bit)\" side by side; R1 outputs (n lines) → R2 inputs; R2 outputs (n lines) → R1 inputs (crossed arrows). y and T2 → 2-input AND gate; its output (yT2) splits to the Load input of R1 and the Load input of R2. Common clock to both."
+ },
+ "fig-x-yT2": {
+  "kind": "DRAW",
+  "spec": "AND gate (inputs y, T2) → OR gate (other input x) → output labelled \"x + yT2\" → Load of register AR (n bits). AR outputs and BR outputs (n lines each) into a box \"n-bit adder\"; adder sum (n lines) → AR inputs. Clock to AR."
+ },
+ "fig-r5-mux": {
+  "kind": "DRAW",
+  "spec": "R0, R1, R2, R3 (8 bits each) → inputs 0, 1, 2, 3 of \"8 × (4 × 1 MUX)\"; MUX outputs (8 lines) → R5 inputs. T0, T1, T2, T3 → \"4 × 2 encoder\" → S1, S0 → MUX select. OR gate (T0, T1, T2, T3) → Load of R5. Clock to R5. Encoder written as S1 = T2 + T3 (OR gate), S0 = T1 + T3 (OR gate)."
+ },
+ "fig-reg-load": {
+  "kind": "DRAW",
+  "spec": "4 D flip-flops A0–A3 with common Clock and Clear; in front of each a 2 × 1 MUX: input 0 = own output Ai, input 1 = data input Ii, select = Load; MUX output → D. Outputs A0–A3."
+ },
+ "fig-adders": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 24 (whole page: binary adder, adder-subtractor, incrementer)"
+ },
+ "fig-arith-circuit": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 25 (whole page: 4-bit arithmetic circuit + function table)"
+ },
+ "fig-alsu": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit1-register-transfer-microoperations.pdf page 32 (right half: one ALSU stage + function table)"
+ },
+ "fig-logic-stage4": {
+  "kind": "DRAW",
+  "spec": "one stage of a 4-operation logic circuit for XOR/XNOR/NOR/NAND. Inputs Aᵢ, Bᵢ on the left, each fanned out to four 2-input gates stacked top to bottom: XOR gate (output Aᵢ ⊕ Bᵢ) → MUX input 0; XNOR gate (output (Aᵢ ⊕ Bᵢ)′) → input 1; NOR gate (output (Aᵢ + Bᵢ)′) → input 2; NAND gate (output (AᵢBᵢ)′) → input 3. One 4×1 MUX box labelled \"4×1 MUX\" with select lines S1, S0 entering from the top; output line labelled Eᵢ on the right. Caption under it: \"Repeat for i = 0 … 7; S1 S0 common to all stages.\""
+ },
+ "fig-decrementer": {
+  "kind": "DRAW",
+  "spec": "four full-adder boxes in a row, labelled FA, right to left stage 0 … 3. Each FA has two top inputs: Aᵢ and a constant 1 (labelled \"1\"). Carry chain: C0 = 0 enters the rightmost FA; C1, C2, C3 arrows go right-to-left between FAs; C4 leaves the leftmost FA on the left. Outputs D0–D3 below each FA. Caption: \"A − 1 = A + 1111\"."
+ },
+ "fig-shifter": {
+  "kind": "DRAW",
+  "spec": "Mano Fig. 4-12: four 2×1 MUXes stacked vertically, outputs H0 (top) … H3 (bottom). Common select S on all four (S = 0 shift right/down, S = 1 shift left/up). MUX for H0: input 0 = serial input I_R, input 1 = A1. H1: 0 = A0, 1 = A2. H2: 0 = A1, 1 = A3. H3: 0 = A2, 1 = serial input I_L. Function table beside it: S = 0 → H0 H1 H2 H3 = I_R A0 A1 A2; S = 1 → A1 A2 A3 I_L."
+ },
+ "fig-410": {
+  "kind": "DRAW",
+  "spec": "(as in Nov-2026 solution QB2): box \"Register R2\" (left); box \"4-bit Adder\" (right of R2); box \"Quad 2 × 1 MUX\" below the adder; box \"Register R1\" below the MUX. Arrows: R2 output → adder input B (slash, 4); R1 output → loops up the right side → adder input A; adder output → MUX input I1 (labelled \"I1 (sum)\"); R2 output also → MUX input I0 (labelled \"I0\"); MUX output → R1 inputs (slash, 4); line \"Select = x\" into the MUX side; line \"Load = T\" into R1's load input; line \"Clock\" into R1's clock input (triangle). Table under it: T x | action — 0 × no load, R1 unchanged; 1 1 R1 ← R1 + R2 (MUX passes sum); 1 0 R1 ← R2 (MUX passes R2)."
+ },
+ "fig-411": {
+  "kind": "DRAW",
+  "spec": "box \"R2 (4-bit register)\" and box \"R1 (4-bit counter with parallel load)\" with inputs Load, Increment, Clock. Box \"4-bit adder\": input A from R1 outputs (4 lines), input B from R2 outputs (4 lines), Cin = 0; adder outputs S0–S3 → R1 parallel inputs I0–I3. Control: x → R1 Load directly; x → NOT gate → x′; x′ and y → 2-input AND gate → R1 Increment (label x′y). Clock to R1 and R2."
+ },
+ "fig-mte4": {
+  "kind": "DRAW",
+  "spec": "box \"AR (n-bit)\" and box \"BR (n-bit)\"; box \"n-bit adder\" with input A from AR, input B from BR; adder output (n lines) → AR inputs. Control gates: y and T2 → 2-input AND gate (output yT2); x and yT2 → 2-input OR gate → \"Load\" input of AR. Clock to AR and BR."
+ },
+ "fig-49": {
+  "kind": "DRAW",
+  "spec": "box \"AR (binary counter with count enable)\" with inputs \"Increment (count enable)\" and Clock. Gates: x, y, T0 → 3-input AND (xyT0); y → NOT → y′; y′ and T2 → 2-input AND (y′T2); xyT0, T1, y′T2 → 3-input OR → Increment input of AR."
+ },
+ "fig-42": {
+  "kind": "DRAW",
+  "spec": "four 8-bit registers R0, R1, R2, R3 feeding a block \"8 MUXes, 4 × 1 each\" (inputs 0 ← R0, 1 ← R1, 2 ← R2, 3 ← R3, 8 lines each); MUX outputs (8 lines) → R5 inputs. Select S1 = OR(T2, T3), S0 = OR(T1, T3) (two 2-input OR gates, common to all 8 MUXes). Load of R5 = 4-input OR(T0, T1, T2, T3). Clock to R5."
+ },
+ "fig-sc-decoder": {
+  "kind": "DRAW",
+  "spec": "4-bit sequence counter SC (inputs INR, CLR, clock) → 4 outputs → block \"4 × 16 decoder\" → 16 output lines labelled T₀, T₁, …, T₁₅; note under it \"only one Tᵢ = 1 at a time\"."
+ },
+ "fig-c1-jk": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/SOLUTION-ETE-ECE2108-2026-11.pdf page 5 (top region: the logic diagram only, down to the line \"Total: 6 AND + 1 NOT + 2 OR gates\")."
+ },
+ "fig-c1-sr": {
+  "kind": "DRAW",
+  "spec": "AND2(x,T₃)=A; AND2(z,T₂)=B; AND2(w,T₅)=P; AND2(y,T₁)=C; inverter G → G′; AND2(B,F′); AND2(B,F); AND2(P,G); AND2(P,G′); OR3(A, B·F′, P·G) → S; OR3(C, B·F, P·G′) → R; SR flip-flop box with S, R, clock C (clk), outputs Q = F and Q′ = F′; F and F′ fed back from the outputs to the two B-AND gates."
+ },
+ "fig-c1-d": {
+  "kind": "DRAW",
+  "spec": "AND2(x,T₃)=A; AND2(y,T₁)=C; AND2(z,T₂)=B; AND2(w,T₅)=P; AND2(B,F′); AND2(P,G); NOR3(C,B,P)=N; AND2(F,N); OR4(A, B·F′, P·G, F·N) → D; D flip-flop box with D, clk, Q = F, Q′ = F′; F and F′ fed back."
+ },
+ "fig-c1-t": {
+  "kind": "DRAW",
+  "spec": "AND3(x,T₃,F′); AND3(y,T₁,F); AND2(z,T₂); XOR2(F,G); AND3(w,T₅,F⊕G); OR4 of the four → T; T flip-flop box with T, clk, Q = F, Q′ = F′; F, F′ fed back."
+ },
+ "fig-ien": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 44 (whole page: statements + JK gate diagram for IEN)."
+ },
+ "fig-r": {
+  "kind": "DRAW",
+  "spec": "NOR3(T₀,T₁,T₂); OR2(FGI,FGO); AND3(NOR output, IEN, OR output) → J; AND2(R,T₂) → K (R taken from the flip-flop's own Q output); JK flip-flop box labelled R with J, K, clk, Q = R."
+ },
+ "fig-overlap": {
+  "kind": "DRAW",
+  "spec": "OR2(a,b); AND2(T₁, a+b) → J; inverter a → a′; AND3(a′,b,T₁); AND2(c,T₄); OR2(a′bT₁, cT₄) → K; JK flip-flop F with J, K, clk, Q = F."
+ },
+ "fig-e": {
+  "kind": "DRAW",
+  "spec": "AND3(D₇, I′, T₃) = r; AND2(D₁,T₅) = A; AND2(r,B₈) = M; AND2(r,B₁₀); AND2(r,B₇) = C7; AND2(r,B₆) = C6; inverters Cout → Cout′, AC(0) → AC(0)′, AC(15) → AC(15)′; AND2(A,Cout); AND2(A,Cout′); AND2(C7,AC(0)); AND2(C7,AC(0)′); AND2(C6,AC(15)); AND2(C6,AC(15)′); OR4(A·Cout, M, C7·AC(0), C6·AC(15)) → J; OR5(A·Cout′, rB₁₀, M, C7·AC(0)′, C6·AC(15)′) → K; JK flip-flop E with clk, Q = E."
+ },
+ "bc-formats": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 17 (whole page: the three formats)"
+ },
+ "bc-instr-table": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 18 (whole page: 25-instruction table)"
+ },
+ "direct-indirect": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 10 (lower half: ADD 457 at address 22, ADD 300 at address 35 → 1350)"
+ },
+ "three-word-placement": {
+  "kind": "DRAW",
+  "spec": "a memory column with addresses on the left: 0100H \"3A ← opcode (word 1), PC points here\"; 0101H \"25 ← address high byte (word 2)\"; 0102H \"30 ← address low byte (word 3)\"; 0103H \"… next instruction\"; gap \"⋮\"; 2530H \"7B ← 8-bit operand\"; a curved arrow from words 2–3 (\"effective address 2530H\") to location 2530H; arrow from 2530H to a box \"DR\"."
+ },
+ "bc-control-unit": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 21 (whole page: IR, 3×8 decoder, 4×16 decoder, SC, control logic gates)"
+ },
+ "bc-timing": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 22 (whole page: clock, T₀–T₄, D₃, CLR SC for D₃T₄: SC ← 0)"
+ },
+ "bc-fetch-bus": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 24 (whole page: fetch-phase register transfers on the bus)"
+ },
+ "bc-mri-flowchart": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 30 (whole page: flowchart of the 7 MRIs)"
+ },
+ "bc-bsa": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 28 (top half: BSA 135 before/after)"
+ },
+ "bc-interrupt": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 37 (whole page: interrupt RTL + memory before/after, PC = 256 → 1)"
+ },
+ "bc-flowchart": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 39 (whole page: complete flowchart with R, D₇, I branches)"
+ },
+ "c7t3-timing": {
+  "kind": "DRAW",
+  "spec": "a timing diagram, 6 clock cycles. Rows: Clock (positive edges labelled, left to right, T₀ T₁ T₂ T₃ T₀ T₁ — each label is the edge that ENDS that timing signal); T₀ high in cycle 1 and again in cycle 5; T₁ high in cycle 2 and cycle 6; T₂ high in cycle 3; T₃ high in cycle 4; T₄ flat low throughout (label \"T₄ never occurs\"); C₇ rises at the edge labelled T₁ (end of cycle 2) and stays high; CLR SC (= C₇T₃) high only during cycle 4; SC value row: 0, 1, 2, 3, 0, 1. Vertical dashed line at the edge labelled T₃ with note \"SC cleared here\"."
+ },
+ "ar-gates": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 43 (whole page: RTL scan list, three expressions, gate diagram into AR)"
+ },
+ "ien-gates": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 44 (whole page: JK IEN with pB₇, pB₆, RT₂)"
+ },
+ "bus-encoder": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 45 (whole page: x₁ = D₄T₄ + D₅T₅, encoder table, encoder block)"
+ },
+ "ac-gates": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 47 (whole page: AC LD/INR/CLR gate structure)"
+ },
+ "bc-bus": {
+  "kind": "CROP",
+  "spec": "subjects/sem-3/11-computer-architecture-and-processor/exam-pack/slides-unit2-basic-computer-organization-design.pdf page 15 (whole page: Fig. 5-4 common bus, select numbers 1–7)"
+ },
+ "pc-gates": {
+  "kind": "DRAW",
+  "spec": "register block \"PC (12 bits)\" with inputs LD, INR, CLR and Clock. LD: AND(D₄,T₄), AND(D₅,T₅) → OR → LD. CLR: AND(R,T₁) → CLR. INR: gates AND(R′,T₁), AND(R,T₂), AND(D₆,T₆,DRz) where DRz = NOR of DR(0–15); r = AND(D₇,I′,T₃); inside r-group: AND(B₄,AC(15)′), AND(B₃,AC(15)), AND(B₂,ACz) where ACz = NOR of AC(0–15), AND(B₁,E′) → OR4 → AND with r; p = AND(D₇,I,T₃); inside p-group: AND(B₉,FGI), AND(B₈,FGO) → OR2 → AND with p; all five terms (R′T₁, RT₂, D₆T₆DRz, r-term, p-term) → OR5 → INR."
+ },
+ "r-ff-gates": {
+  "kind": "DRAW",
+  "spec": "JK flip-flop \"R\": J input from AND3(NOR(T₀,T₁,T₂), IEN, OR(FGI,FGO)); K input from AND(R,T₂); clock; Q = R."
+ },
+ "single-bus-datapath": {
+  "kind": "DRAW",
+  "spec": "a vertical \"Internal processor bus\" line. Left of the bus, top to bottom: box \"PC\" (two-way arrow to bus, labels PCin, PCout); box \"MAR\" (arrow from bus only, label MARin; its output arrow goes left to \"Address lines\" of a box \"Memory bus\"); box \"MDR\" (two-way arrow to bus labelled MDRin/MDRout, and two-way arrow left to \"Data lines\" labelled MDRinE/MDRoutE); box \"IR\" (arrow from bus labelled IRin; output arrow to a box \"Instruction decoder and control logic\" which emits \"Control signals\"; a separate arrow from IR to bus labelled \"Offset-field-of-IRout\"). Right of the bus, top to bottom: boxes \"R0\", \"R1\", \"⋮\", \"Rn−1\" (two-way arrows, Riin/Riout); box \"TEMP\"; box \"Y\" (arrow from bus, label Yin; output to MUX input 1); constant \"4\" to MUX input 0; \"MUX\" with control \"Select (Select4 / SelectY)\", output to ALU input A; ALU input B straight from the bus; \"ALU\" with control lines \"Add, Sub, XOR …\" and \"Carry-in\"; ALU output to box \"Z\" (label Zin); Z output back to bus (label Zout). Memory bus control lines \"Read, Write, MFC\" between control logic and memory."
+ },
+ "mem-read-timing": {
+  "kind": "DRAW",
+  "spec": "a timing diagram over 3 steps (step 2 stretched to several clock cycles): rows Clock; MARin high in step 1; Address valid from step 1 onward; Read high in step 1; MR (memory read) from end of step 1; MDRinE high through step 2; Data valid near the end of step 2; MFC pulse at the end of step 2; MDRout and R2in high in step 3. Label steps 1, 2 (waits for MFC), 3 above."
+ }
+}

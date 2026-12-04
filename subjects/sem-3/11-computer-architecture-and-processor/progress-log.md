@@ -408,3 +408,10 @@
 - [2026-11-27] Inbox triage: `instcV2.md` (CAP chat file v2, 1302 lines, Progress dated 26 Nov 06:15) → `chat-pack/instructions-chat-v2.md`;
   v1 kept beside it. v2 is the template named in the DSA chat-pack brief.
 - [2026-11-27] `chat-pack/instructions-chat-v2.md` moved to root `chat-pack-template/reference-instcV2-CAP.md` (learner: reuse the instcV2 format for other subjects). v1 stays in `chat-pack/`.
+- [2026-12-04] **3-day rescue build started (learner request, overnight, deadline ~5am).** A friend of the learner failed the
+  CAP ETE; build three day-PDFs (4–5 h each) teaching from the professor's/Mano's methods only, DE-bridged, test-right-after-teach,
+  Day 2–3 opener tests, Day-3 unseen test (held back: PYQ-SUMMER-2026-07). Learner rule (from the professor): conditional
+  flip-flop statement questions are solved starting from the excitation table of the given flip-flop. Two-layer build:
+  `rescue-3day/frozen/` (sourced, independently re-solved content) → `rescue-3day/src/content/` (teaching, answers copied
+  verbatim, script-checked). Spec: `rescue-3day/SPEC.md`. New paper (Nov-2026 ETE, 2 photos) + `CAP_EndTerm_Solutions.pdf`
+  received in `_inbox/`.
