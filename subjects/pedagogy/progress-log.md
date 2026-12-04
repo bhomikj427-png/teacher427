@@ -4,7 +4,7 @@
 - Last session: 2026-12-04
 - Where we stopped: S13 done → **stage-2✓** (2026-12-04); S12e-rest done same session
 - Recap: S0–S10b-2 done → stage-1✓ (Part A + Part B complete). Stage 2: S11a + S11b + S12a–S12d done (A1–A8 + B1–B5 verified; M1–M93); 229 source rows. S12e (matrix) + S13 (surplus test 12/12, integrity audit) done 2026-12-04 → stage-2✓; M1–M96; 230 source rows
-- Next up: S14 study-pack pilot (learner present; also decide the 3 pending engine proposals)
+- Next up: learner asked (2026-12-04) for phone-usable pedagogy files for travel → chat-session files (chat-pack-template/TEMPLATE.md, ranked by importance, not exam odds) and/or S14 study-pack pilot; learner also decides the 3 pending engine proposals (sprints.md backlog)
 - Due for review today: none (no teaching yet — gate)
 
 ## Mastery ledger
