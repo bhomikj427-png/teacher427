@@ -122,8 +122,8 @@ Rohrer; Carpenter's classroom spacing work).
   maths classes, 4 months of periodic interleaved vs blocked assignments, then an interleaved
   review for both; unannounced test one month later: **61% vs 38%, d = 0.83**; teachers
   implemented it without training and supported it in a survey taken before they knew the results.
-- Meta-level: BR19 (g = 0.42 overall; maths small but significant; reversed for expository text
-  — A4).
+- Meta-level: BR19 (g = 0.42 overall; maths small but significant; reversed for word lists, g = −0.39;
+  expository text nonsignificant — A4).
 
 **Mechanism.** → A4 interleaving row; A3 row 5 (conditional knowledge: *which* method applies).
 Blocked practice lets the student know the strategy before reading the problem; interleaving

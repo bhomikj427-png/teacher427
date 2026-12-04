@@ -81,7 +81,7 @@
 | S11a | Stage 2 — Part A verification: **A1–A4** (+ backlog rows targeted S11 that belong to A1–A4) | sprints.md, A1–A4, sources (IDs) | corrections in A1–A4 + sources + CHANGELOG | every A1–A4 effect size checked at the paper (abstract or better; full-text gaps carried with reason — wording amended 2026-11-16 per review to match the bar applied) ; `uncertain` tags resolved or kept with reason | **done 2026-11-16** (partial in session 4; finished S11a-rest: A4 swept; ATS17 g + SK21 method carried to S12 with reason) |
 | S11b | Stage 2 — Part A verification: **A5–A8** (+ their S11 backlog rows; engine 80% note) | sprints.md, A5–A8, sources (IDs) | corrections in A5–A8 + sources + CHANGELOG | same for A5–A8 | split (2026-11-16, context hygiene): **S11b-1 = A5 + A6** (GH80/83, Barnett & Ceci, MBF77, NA06, Pan & Carpenter 2023, LAA80/Stone) · **S11b-2 = A7 + A8 + engine 80% note** (Z02, DR12, DB08, RT11, P08, Y19, Dek12, 10%-brain, MPDK16, Ros12/80%) · **S11b-1 done 2026-11-16** (finished as S11b-1-rest; BC02, MBF77 primary, LAA80 numeric ES → S12 with reason) · **S11b-2 done 2026-11-16** (partial in session 7; finished S11b-2-rest in session 8: M87–M93, ladder) → **S11b done** |
 | S12 | Stage 2 — Part B verification + A↔B matrix | all B files, A3, A4 | `matrix.md` (info type × teacher/method × grade) | every B grade re-checked; matrix complete | split (2026-11-16, context hygiene; ~50 backlog rows target S12): **S12a = B1** (backlog rows from S7a/S7b) · **S12b = B2 + B3** (rows from S8a/S8b) · **S12c = B4a + B4b** (rows from S9a/S9b) · **S12d = B5 + Sung + Part A stragglers** (rows from S10a/S10b + BC02, MBF77, LAA80, A2 priming, ATS17, SK21, CRK22, M85, DGBWR23) · **S12e = A↔B matrix** (`matrix.md`). Each part: re-check every grade in its files, work its backlog rows (close or carry with reason), Stage-2 ladder pass on its misconceptions · **S12a done 2026-11-16** (partial in session 9; finished S12a-rest in session 10: grades re-checked, M49–M56 all verified, book primaries carried to S13 with reason) · **S12b done 2026-11-16** (session 12: grades re-checked, Bruner CPA → M−; M15/M57/M59/M61/M63 verified; 8 sources added, 217) · **S12d partial 2026-11-16** (session 15: B5 grades 8/8; SK21 full text, M68/M82/M85 verified; open → S12d-2: rest of S10a/S10b rows + Part A stragglers) · **S12d done 2026-11-16** (S12d-2, session 16: M74/M79/M80/M81/M86 verified; Cold Call learning evidence LB14/Car15; Sung wording J8/J13/J26 at his videos; KBa11 + Wil03 identifications; rest carried to S13 with reasons) · **S12c done 2026-11-16** (partial in session 13: grades re-checked, 8 backlog rows closed, M66/M69/M70/M73 verified; finished S12c-rest in session 15: MMK16 + UZST21 added to B4a §5, SM-2-vs-fixed untested, MN19 read to the end) · **S12e partial 2026-11-16** (session 17: `matrix.md` §1–4 written from summaries; operator stop; open → S12e-rest) · **S12e done 2026-12-04** (S12e-rest: M94–M96 entries; B5 §7 cells fixed against the body; split grades 30/61) → **S12 done** |
-| S13 | §0 surplus test + integrity audit | everything | audit note in CHANGELOG; 00-map stamp | surplus test recorded; zero unsourced claims | **done 2026-12-04** (surplus 12/12; 0 dangling IDs, 0 unsourced found) → **stage-2✓** |
+| S13 | §0 surplus test + integrity audit | everything | audit note in CHANGELOG; 00-map stamp | surplus test recorded; zero unsourced claims | **done 2026-12-04** (surplus 12/12; 0 dangling IDs; 0 unsourced found by script) → **stage-2✓** |
 | S14 | Study-pack pilot (v1.2 spec) | study-pack-format.md, reference files, A1, A3 | `study-pack/00-START-HERE` + one topic file | learner sign-off | |
 | S15+ | Pack build in START-HERE priority order | spec + the topic's KB file | one or two topic files per session | each file passes spec checks | |
 
@@ -110,16 +110,16 @@ Read at start: <exact file list = Sy Inputs>
 | S5 closed: DR12 + RDS13 added to canon ✓ (numbers still open, rows below) | — | — |
 | A2: priming → neocortex placement (S11a: not-hippocampus settled via SS17; Squire full texts 403) — carried S12d-2, Squire full texts still 403 | S2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | S10a closed: response video located (BK22 Keep 2022 + JS-CO) ✓; digest claims caption-checked except J8, J10, J13 (row below) | — | — |
-| Sung J10 (analogies: not found as advice in 5 of his videos, S12d-2) and J8 "develop last" (course only; first half confirmed at JS-IL); J22 SuperMemo page (404). J13 closed S12d-2 (JS-CC) | S10a | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
+| Sung J10 (analogies: not found as advice in 5 of his videos, S12d-2) and J8 "develop last" (course only; first half confirmed at JS-IL); J22 SuperMemo page (404). J13 closed S12d-2 (JS-CC) | S10a | living (not found in 5 of his videos — a search gap, not a missing copy; J10/J8 verdicts stay as written; reopen if a Sung source states them) |
 | ICS22 *Report on Learning* (iCanStudy 2022) — read if obtainable; any later peer-reviewed Sung outcome study — S12d-2: only third-party Scribd uploads found (not used); official copy needs sign-up | S10a | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | Roster open leads (Kumon RCT full text, Nuthall 3 encounters, gurukul/chavruta) — S7b closed: Montessori meta (Ra23 + Li25), Suzuki (LWW24), Moore (none found; IBL La14) | S0 | S8a–S9b |
 | S11a closed: D13 moderate list ✓ · BB92 editors/pages ✓ · RK06 ✓ · PR18 ✓ · LTM capacity ✓ (St73, BKAO08) · KCP12 row 2 ✓ · CKS17 ✓ (quote replaced) · BR19 ✓ · RDS13 ✓ (DGBWR23) | — | — |
 | S2 closed: Squire vol/issue ✓, BB92 + KB11 + PR18 added to canon ✓ | — | — |
 | S3 closed: Krathwohl procedural wording ✓ (full text) · KLI typology ✓ (CRK22 full text) · Gagné ✓ (G84 full text replaces 1985 edition) | — | — |
-| CRK22 proceedings page numbers (escholarship PDF returned empty S11a-rest; replication part closed) — S12d-2: Crossref/OpenAlex/escholarship give nothing; cosmetic | S3 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
+| CRK22 proceedings page numbers (escholarship PDF returned empty S11a-rest; replication part closed) — S12d-2: Crossref/OpenAlex/escholarship give nothing; cosmetic | S3 | living (cosmetic: page numbers only; the claim is verified) |
 | S11a closed: KMS10 perceptual-learning efficacy → A3 row 7 `contested` (developer-lab evidence); peer-reviewed RCT question stays on the MPDK16 row | — | — |
 | A4 items checked only at abstract in S11a (S11a Done-when amended to "abstract or better"): ATS17, C06, BR19, YLVYS21, YF19 — read at full text where obtainable | review 2026-11-16 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
-| Misconception status-ladder pass: move every `written` entry whose correction now rests on a full-text read to `verified` (M19, M35 done 2026-11-16) | review 2026-11-16 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
+| Misconception status-ladder pass: move every `written` entry whose correction now rests on a full-text read to `verified` (M19, M35 done 2026-11-16) | review 2026-11-16 | done 2026-12-04 for every entry whose cited sources are all at full text (M13: load-bearing part) (M7/M13/M16/M17/M28/M29/M33/M38); the remaining 50 `written` rest on ≥1 abstract-level or unread source — reopen per entry when that source is read |
 | S12d closed: M85 wider literature ✓ (GC16 full text review + MPLV13; M85 verified) · SK21 0.87 method ✓ (full text: p-curve; M68 verified) · Gd89 pages ✓ (Crossref) · GFG01 abstract ✓ (decline, subject-dependent) | — | — |
 | SO09 full text (no free copy: Lancaster no file, figshare no files) — M78 stays written | S12d | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | ATS17 numeric g (WSU 403, ERIC abstract has no number; numeric role moved to YLVYS21 in S11a-rest — row stays for completeness only) | S4 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
@@ -155,7 +155,7 @@ Read at start: <exact file list = Sy Inputs>
 | *Make It Stick* (2014, in-copyright book, not read) | S9a | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | S11b-2-rest closed: A7/A8 misconception pass ✓ (M87–M93 new; M42, M45, M47 → verified) · Wi19 authors + article no. ✓ (full text PMC6831579) | — | — |
 | Full text for the A7/A8 misconceptions still at `written`: RT11 (M41), KoB08 (M88), CGNA96 (M46, APA paywall), Hy07 (M91) | S11b-2-rest | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
-| Og25's cited experiment [6] (Pomodoro-trained students beat fixed schedules on test performance) — identify and read | S11b-2-rest | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
+| Og25's cited experiment [6] (Pomodoro-trained students beat fixed schedules on test performance) — identify and read | S11b-2-rest | living (experiment not yet identified — a search task, not a copy problem; reopen when A7/A8 is packed) |
 | Nut07 three/four encounters at the book (pp. 63, 126) or NA93 full text (AERJ, closed) | S9b-2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | Hat09 d = 0.40 hinge at the book ("over 800" is its subtitle); Willingham 2009 book "residue of thought" wording | S9b-2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | *Seven Myths* chapter-level source check (book not read; EAP17 review only); *Teaching Secondary Science* (Boxer) claim at the book (LB-AB review only) — carried S12d-2, books not read | S10b-2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
@@ -166,7 +166,51 @@ Read at start: <exact file list = Sy Inputs>
 | S12d-2 closed: M74/M79/M80/M81/M86 verified ✓ · Cold Call learning test ✓ (LB14 randomized null on midterm, Car15 mixed; TLAC package still untested — stated in B5 §4) · Willingham 2003 = Wil03, deep/shallow is in it ✓ · Abdaal 2011 study = KBa11 ✓ · DGBWR23 year 2023 ✓ · J13 wording ✓ (JS-CC) | — | — |
 | B5 misconceptions still `written`: M76 (KGF19 paywalled), M77 + M83 (RD11 paywalled), M84 (SFD22: open copy is only an earlier conference deck) | S12d-2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
 | S12e closed: M94–M96 written ✓ · matrix spot-check ✓ (B5 §7 fixed) · split-grade count ✓ · CHANGELOG + 00-map + README pointer ✓ | S12e | closed S12e-rest |
+| Engine proposals pending the learner: B4b §1 80% wording; matrix §4 row 7 perceptual-classification routine; row 6 calibration practice — not decided (learner 2026-12-04: no answer yet) | S12e | S14 (learner present) |
 | EEPA primary of the ICP coaching evaluation (Doughty et al. 2026; EdWeek report read S12d-2 = EW26) | S10b-2 | living (S13: carried — no open copy; claim stays tagged in the KB; reopen when its topic is packed) |
+
+## Open assumptions (persistent — recovered 2026-12-04 from hand-off history; a hand-off now only adds new numbers here)
+
+- (1) split S10 into S10a/S10b without asking — the hand-off predicted it
+- (2) added research-tools/yt_search.py + cap.py (helpers, no engine change)
+- (3) caption transcripts kept in %TEMP%, not committed (third-party text).
+- (4) Bi18 read from a gwern.net mirror (matches journal pagination 703–725)
+- (5) S11b split a/b.
+- (6) GH83 read from a gwern.net scan; GH80 numbers taken from the authors' own recap in GH83, not GH80 itself.
+- (7) Cap25 test treated as immediate (whole session ~75 min, no delayed test found in the text).
+- (8) NA06's "0.5–0.7 moderate" summary line in A6 §4 is my own synthesis of NA06 + Sch17, not a figure either paper states.
+- (9) S11a Done-when reworded to the bar applied rather than reopening S11a (abstract-only A4 items carried to S13 instead).
+- (10) DB08 moderators taken from Pan17's verbatim quote of DB08 p. 246 (DB08 itself unread).
+- (11) Wi19 authors/article number from memory, flagged verify.
+- (12) "10% of the brain" kept as prevalence-only rather than dropped.
+- (13) M42 marked verified on the authors' own full-text guide (DGBWR23) rather than RDS13 itself.
+- (14) M92 placed in A8 §3 (test kit), shared with B4b §1.
+- (15) Og25's cited test-score experiment noted as `uncertain` rather than read.
+- (16) RS1599 translator = Farrell inferred from his signed introduction + the BC catalog record, not from a title page.
+- (17) CSJ01 copy is the Chi lab's own hosted PDF.
+- (18) Orbis Pictus "first" dropped rather than sourced.
+- (19) Pestalozzi fading lowered to M− on one abstract-level study (BG13) + an underspecified theory.
+- (20) M50/M51/M54 marked verified where part of the correction rests on abstracts (LH16, KSC06, BG13) and the load-bearing part on full text.
+- (21) VL11 table taken from VanLehn's own talk slides, not the paper.
+- (22) M15/M63 verified on the same rule as (20).
+- (23) LY25 author initials from the paper header (Chinese name order may be reversed).
+- (24) Phonics included as a pointer rather than dropped.
+- (25) Log-first slip on the VL11 edit (KB written seconds before its log line, same step).
+- (26) ANB21 numbers taken from the PsyArXiv preprint, not the journal version.
+- (27) KSC06 read from a course-reading copy (davidlewisphd.com).
+- (28) Nuthall death year from the University of Canterbury trust page (no obituary read).
+- (29) M70 verified with D13 lists checked only in S11a.
+- (30) UZST21 from abstract + author blog.
+- (31) M85 verified with GC16's own literature review as the "wider literature" check (no separate reciprocal-effects meta read).
+- (32) Log-first slip: the M82/B5 §8 MMK16 edit was logged right after the edit, not before.
+- (33) M82 verified on MMK16 full text while KBa11 is still abstract-only.
+- (34) M79 verified on DHP19's description of the shared design, DHP13 itself still abstract.
+- (35) Log-first slips again for the B5 §4 and EW26 edits (logged right after).
+- (36) Scribd copies of ICS22 deliberately not used (third-party uploads).
+- (37) frames ("all") are kept out of the row columns rather than ticking every row, to avoid overclaiming coverage.
+- (38) Log-first slip for matrix.md (written, then logged immediately).
+- (39) the "zero unsourced claims" check was a script (ID resolution + numeric-claim scan), not a line-by-line read of 6.5k lines; the Stage-2 passes S11a–S12d were the line-level check.
+- (40) backlog rows targeted S13 were carried as `living` rather than worked again (each already logged 1–3 failed attempts).
 
 ## Research tooling notes (what worked, S7a–S7b — read with the hand-off)
 
@@ -211,21 +255,22 @@ Written: misconceptions.md — M94 (written), M95, M96 (verified) full entries +
   matrix.md — header note; row 3/row 6/cross-tab cells for B5 §7 fixed (Harvard rows 1 + 6,
   Furst row 3, Mccrea row 6 only); §3 item 1 (row 6 has two S) and item 3 (30/61 split; 22 package <
   mechanism; 17 "T or M / S") · B5 Summary serves 2–4, 6 → 1–4, 6; §3 CO19 citation · A6 J14 +SCA24 ·
-  B4a §6 +MN19 · sources.md +CO19 (231 rows) · 00-map stage stamp + matrix.md in file list ·
+  B4a §6 +MN19 · sources.md +CO19 (230 rows) · 00-map stage stamp + matrix.md in file list ·
   README-part-A pointer · CHANGELOG: S12e/S12e-rest line + S13 audit note (surplus test 12 probes)
 Verified this sprint: OS19 ref. 14 at OS19 full text (Europe PMC XML) = Chen & Oakley, AERA 2019
   Toronto; integrity scripts (0 dangling IDs among 230; 27 numeric blocks reviewed, 2 fixed)
 Open (carried): Verify backlog rows retargeted from S13 to `living` (in-copyright books,
   paywalled papers; claims stay tagged). Three engine proposals PENDING the learner (B4b §1 80%
   wording; matrix §4 row 7 perceptual routine; row 6 calibration) — not decided, engine not edited.
-Decisions made: stage-2✓ = "good enough to teach from now"; backlog no longer gates.
+Decisions made: stage-2✓ = "good enough to teach from now"; backlog no longer gates (protocol §0 reading — confirm with the learner at S14).
   M94 held at `written` (BR19 moderator numbers at abstract).
 Helpers: none used (no figures; audit by scripts) — the work was truth calls and KB prose.
-Assumptions to review (open): (6)–(38) as before. New: (39) the "zero unsourced claims" check was
+Assumptions to review (open): see *Open assumptions* section (1)–(40). Last added: (39) the "zero unsourced claims" check was
   a script (ID resolution + numeric-claim scan), not a line-by-line read of 6.5k lines; the
   Stage-2 passes S11a–S12d were the line-level check. (40) backlog rows targeted S13 were carried
   as `living` rather than worked again (each already logged 1–3 failed attempts).
-Next sprint: S14 — study-pack pilot (v1.2 spec); needs the learner present for sign-off; the
-  milestone of this auto run ends here.
+Next sprint: S14 — study-pack pilot (current spec, study-pack-format.md); needs the learner present
+  for sign-off — first action: read study-pack-format.md + the 3 reference files, then draft
+  00-START-HERE's ranked outline for the learner. Also at S14: learner decides the 3 engine proposals.
 Read at start: study-pack-format.md, reference files, A1, A3 (S14 Inputs).
 ```

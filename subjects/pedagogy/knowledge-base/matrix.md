@@ -223,9 +223,9 @@ summary line in Part B appears once.
    responses with feedback (A4 §1). Historical (B1), legendary (B3) and branded (B5) entries reach
    S only *through* those mechanisms (B1, B3, B5 patterns).
 3. **Package grade < mechanism grade, almost everywhere.** 30 of the 61 rows carry a split
-   ("/") grade; in 22 of them the package grade is below the mechanism grade, and in 17 the
-   form is "T or M package / S mechanism" (counted S12e-rest; the other 8 split rows are
-   translator / own-method or maths / general splits). The tested packages that reach S as a whole are
+   ("/") grade (counted S12e-rest, §2); in most of them the package is graded below the
+   mechanism inside it, typically "T or M package / S mechanism". (Exact sub-counts removed
+   2026-12-04: they depended on how translator and own-method splits were classed.) The tested packages that reach S as a whole are
    few: DI (with COI), classroom quizzing, successive relearning, interleaved maths homework,
    active learning in STEM, and CLT's worked examples for novices.
 4. **The X grades are all famous numbers or slogans, not mechanisms:** 2σ (Bloom), 0.4–0.7

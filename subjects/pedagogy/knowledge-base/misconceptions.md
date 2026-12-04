@@ -16,17 +16,17 @@
 | M4 | Working memory holds 7 ± 2 items | A2 | written |
 | M5 | People learn best in their "learning style" | A8 | written |
 | M6 | Rereading and highlighting are good study techniques | A4 | written |
-| M7 | One best study method works for all material | A3, A4 | written |
+| M7 | One best study method works for all material | A3, A4 | verified |
 | M8 | Experts just have better memories / are smarter | A5 | written |
 | M9 | If you learned it, you can use it anywhere | A5 | written |
 | M10 | Wrong guesses before studying hurt learning | A6 | written |
 | M11 | Retrieval practice only checks memory; it doesn't build understanding | A1, A6 | written |
 | M12 | Mind maps always beat linear notes | A6 | written |
-| M13 | The "Feynman Technique" was Feynman's method | A8, B3 | written |
+| M13 | The "Feynman Technique" was Feynman's method | A8, B3 | verified |
 | M14 | The learning pyramid ("10% of what we read…") | A8 | written |
 | M15 | One-to-one tutoring reliably gives a 2-sigma gain | B2 | verified |
-| M16 | Any difficulty is a "desirable difficulty" | A1, A4 | written |
-| M17 | Novices learn best by discovering things themselves | A4 | written |
+| M16 | Any difficulty is a "desirable difficulty" | A1, A4 | verified |
+| M17 | Novices learn best by discovering things themselves | A4 | verified |
 | M18 | If I can't recall it, I never learned it | A1 | written |
 | M19 | Doing well right after studying proves the method works | A1 | verified |
 | M20 | For deep understanding, elaborating (e.g. concept mapping) beats testing yourself | A1, A6 | written |
@@ -37,17 +37,17 @@
 | M25 | Sleep is time lost from studying; all-nighters add study time | A2 | written |
 | M26 | Memorizing facts is the opposite of understanding | A3 | written |
 | M27 | If I understand how a procedure works, I can do it | A3 | written |
-| M28 | Bloom's taxonomy is a strict ladder and "remember" is low-value | A3 | written |
-| M29 | Knowing a concept = being able to state its definition | A3 | written |
+| M28 | Bloom's taxonomy is a strict ladder and "remember" is low-value | A3 | verified |
+| M29 | Knowing a concept = being able to state its definition | A3 | verified |
 | M30 | If it were taught right, it would come as naturally as learning to talk | A3 | written |
 | M31 | Worked examples are spoon-feeding; real learners should solve problems from the start | A4 | written |
 | M32 | Interleaving always beats blocking | A4 | written |
-| M33 | Productive failure means letting students struggle without help | A4 | written |
+| M33 | Productive failure means letting students struggle without help | A4 | verified |
 | M34 | 10,000 hours of practice makes anyone an expert | A5 | written |
 | M35 | Once you've seen an example, you'll recognise when to use it | A5 | verified |
 | M36 | Experts follow the same steps as novices, just faster | A5 | written |
 | M37 | Active learning means being busy: highlighting, copying, rewriting notes | A6 | written |
-| M38 | Pre-reading or "priming" a chapter makes all of it stick better | A6 | written |
+| M38 | Pre-reading or "priming" a chapter makes all of it stick better | A6 | verified |
 | M39 | Deeper processing always helps, whatever the material and the test | A6 | written |
 | M40 | Studying a good mind map someone else made is as useful as making your own | A6 | written |
 | M41 | Rating how well I know it right after studying tells me what I'll remember | A7 | written |
@@ -162,7 +162,7 @@
   successfully, they become undesirable difficulties" (BB11, verbatim). Confusion and noise are
   just difficulties.
 - **Exposing question:** "Can the learner succeed at this with effort — or not at all yet?"
-- **Unit:** A1 §4, A4. Status: written.
+- **Unit:** A1 §4, A4. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M18 — If I can't recall it, I never learned it
 - **Why it feels true:** recall failure is the only signal you can see.
@@ -235,7 +235,7 @@
   variable skills (CRK22: concept-type × training-type interaction, d = 0.38, single study).
 - **Exposing question:** "Is this a fact with one answer, or a skill where each problem is
   different?"
-- **Unit:** A3 §2, §5; A4. Status: written.
+- **Unit:** A3 §2, §5; A4. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M26 — Memorizing facts is the opposite of understanding
 - **Why it feels true:** rote cramming without meaning is real and useless; "understanding over
@@ -263,7 +263,7 @@
   processes (explaining) are more complex than some Apply processes (executing) (K02, p. 215).
   Remembering is the base the others operate on, not a lesser goal.
 - **Exposing question:** "Can you analyze a circuit whose component laws you can't remember?"
-- **Unit:** A3 §2.1. Status: written.
+- **Unit:** A3 §2.1. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M29 — Knowing a concept = being able to state its definition
 - **Why it feels true:** tests often ask for definitions; reciting one feels like knowing.
@@ -271,7 +271,7 @@
   instances (G84). In KLI, category knowledge has a *variable* application condition: it must
   fire on cases never seen before (CRK22). A definition is a fact *about* the concept.
 - **Exposing question:** "Here are five new circuits; which connections are in series?"
-- **Unit:** A3 §2.2, §3 row 2. Status: written.
+- **Unit:** A3 §2.2, §3 row 2. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M30 — If it were taught right, it would come as naturally as learning to talk
 - **Why it feels true:** speech and face recognition are effortless, so effortful learning feels
@@ -310,7 +310,7 @@
   Productive failure works only when attempts are designed *and followed by instruction*, and it
   reverses for young learners (SK21). Scaffolded inquiry ≠ minimal guidance (2007 rebuttals).
 - **Exposing question:** "After the struggle, who teaches the canonical solution, and when?"
-- **Unit:** A4 §3. Status: written.
+- **Unit:** A4 §3. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M31 — Worked examples are spoon-feeding; real learners should solve problems from the start
 - **Why it feels true:** solving feels active; studying a solution feels passive.
@@ -334,7 +334,7 @@
   The struggle is designed, and the instruction that follows builds on students' attempts. Remove
   the instruction and it becomes minimal guidance (KSC06).
 - **Exposing question:** "What happens straight after the struggle?"
-- **Unit:** A4 §1, §3. Status: written.
+- **Unit:** A4 §1, §3. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M34 — 10,000 hours of practice makes anyone an expert
 - **Why it feels true:** popular books; every expert practised a lot.
@@ -395,7 +395,7 @@
   effect on the rest of the material (g = 0.04, k = 91; SCA24). The attention they create is
   targeted. Familiarity from skimming is fluency (A1), not learning.
 - **Exposing question:** "Which questions did your pre-study ask — and were those the ones you improved on?"
-- **Unit:** A6 §5. Status: written.
+- **Unit:** A6 §5. Status: verified (2026-12-04 ladder pass: every source in the correction at full text).
 
 ### M39 — Deeper processing always helps, whatever the material and the test
 - **Why it feels true:** "deep" sounds better than "shallow" in every case.
@@ -472,7 +472,7 @@
   are well-evidenced anyway: self-explanation (Bi18), teaching as generative learning (FM16). Its
   popularizer warns it does not replace practice problems.
 - **Exposing question:** "Where did Feynman write these steps down?"
-- **Unit:** A8 §2 myth 7; B5 §2. Status: written (attribution `settled` S10b-1).
+- **Unit:** A8 §2 myth 7; B5 §2. Status: verified (2026-12-04 ladder pass: load-bearing attribution at full text, SY-FT11 + SY-FT24; FM16 support at abstract — same rule as assumption (20)) (attribution `settled` S10b-1).
 
 ### M14 — The learning pyramid ("we remember 10% of what we read … 90% of what we teach")
 - **Why it feels true:** tidy numbers; its message (doing beats watching) is partly right.

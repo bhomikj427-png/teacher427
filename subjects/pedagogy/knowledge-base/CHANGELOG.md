@@ -176,13 +176,14 @@
 12. *Why are legends (Escalante, Jesuit schools) not evidence for their methods?* → cases without
     comparison, survivorship, method tied to the person; only the separately tested mechanisms
     reach S (matrix §3; M50, M61, M95). ✓
+
 **Result: 12/12 answered from mechanism with sources → §0 surplus test passed.**
 
 **Integrity audit (by script, S13).** 230 source IDs in `sources.md`; every source ID cited in the
 KB files resolves (0 dangling; the one non-matching token, "BF01", is a Bayes factor). Numeric-claim
 scan: 27 paragraphs with a number and no ID on the same block; 25 are titles, quoted myths,
 sub-bullets under a sourced lead line, or summary rows pointing to a sourced section; 2 fixed
-(A6 J14 line + SCA24; B4a §6 + MN19) → **0 unsourced claims found**. Misconceptions: 96 index
+(A6 J14 line + SCA24; B4a §6 + MN19) → **0 found by script** (ID resolution + numeric scan; the line-level check was the Stage-2 passes S11a–S12d). Misconceptions: 96 index
 rows = 96 entries, 0 seeds; 38 verified, 58 written (written = correction sourced at abstract level,
 full text not reachable; reasons in each entry and the Verify backlog). OS19 citation checked at
 OS19 full text: ref. 14 = Chen & Oakley, AERA 2019 (new row CO19, T3, not read) — B5 §3 updated.
@@ -191,4 +192,5 @@ OS19 full text: ref. 14 = Chen & Oakley, AERA 2019 (new row CO19, T3, not read) 
 living): (a) three engine proposals **pending the learner** — B4b §1 80% wording; matrix §4 row 7
 perceptual-classification routine; row 6 calibration practice; (b) Verify backlog rows carried as
 `living` (in-copyright books, paywalled papers; each claim already tagged `uncertain` or held at
-`written` in the KB); (c) assumptions to review (6)–(38) in the sprints hand-off history.
+`written` in the KB); (c) assumptions to review — now kept in sprints.md *Open assumptions* (1)–(40).
+- [2026-12-04] Review fixes on S12e-rest/S13: B4a §4 BR19 line (word lists reversed, expository ns); matrix §3 item 3 sub-counts removed; misconception ladder pass M7/M13/M16/M17/M28/M29/M33/M38 → verified (now 46 verified / 50 written); audit wording; sources total 230; persistent Open assumptions in sprints.md.
