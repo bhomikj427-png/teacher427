@@ -199,7 +199,7 @@ thought?", read S9a).** An essay on quantum computing with **112 spaced-repetiti
 embedded in the text**; readers answer them while reading, then get emailed review sessions at
 growing intervals.
 
-**Evidence (their own data, stated as preliminary).** Six months after release, 195 users had
+**Evidence (their own data, stated as preliminary; MN19).** Six months after release, 195 users had
 shown one month of retention on ≥ 80% of the cards; ≈ 54 days of demonstrated retention per
 question typically took about **95 minutes** of total review; in a small two-week experiment
 (16 regular-review vs 25 delayed-review users), regular review moved accuracy 89% → 96%, delayed

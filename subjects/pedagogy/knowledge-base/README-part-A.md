@@ -59,6 +59,8 @@ A8 last (each myth is refuted by a mechanism in A1–A7)
 | 7 Perceptual | Many classified examples with feedback (`uncertain`) | A5 §2 | — |
 | 8 Motor | Practice with feedback, staged | A5 §4 | M34 |
 
+Which Part B teachers and methods serve each row, with grades: `matrix.md` §1 (traps M94–M96).
+
 ## The three uses (every unit ends with them)
 - **As a learner** — what to do at your desk.
 - **As a teacher** — what to change in a lesson.

@@ -186,7 +186,7 @@
 - **J13** (personal question bank): self-generated questions are ICAP constructive; no
   meta-analysis read this sprint.
 - **J14** (priming is one of the most important things): prequestions work (g = 0.54) but only for
-  what is asked (general g = 0.04).
+  what is asked (general g = 0.04) (SCA24, §5).
 - **J19** (passive video is D-tier): ICAP passive = inert storage (CW14).
 
 ## Misconceptions owned

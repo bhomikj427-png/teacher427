@@ -103,6 +103,9 @@
 | M91 | Coordination exercises (e.g. Brain Gym) "integrate the hemispheres" and boost learning | A8 | written |
 | M92 | About 80% success during practice is a proven optimal rate for learning | A8 (B4b) | verified |
 | M93 | A big, pre-registered trial with a "significant" effect means the effect is large | A8 | verified |
+| M94 | A method graded "strong" works for every kind of material | matrix | written |
+| M95 | If many famous teachers used a method, that adds up to strong evidence | matrix | verified |
+| M96 | The best-known name for a method is the version with the evidence | matrix | verified |
 
 ---
 
@@ -1054,10 +1057,54 @@
   random?"
 - **Unit:** B5 §6 (Christodoulou). Status: verified (2026-11-16, BW15 full 3-pp. paper read; VBDD19 abstract for the non-adaptive figure — S12d-2).
 
+### M94 — A method graded "strong" works for every kind of material
+- **Why it feels true:** grades are reported per method ("interleaving works", "productive failure
+  works"), so the label travels with the method's name, not with the material it was tested on.
+- **Correction:** a grade belongs to a *method × kind-of-information* pair. Interleaving: g = 0.42
+  overall, 0.67 for paintings, but **reversed for word lists (blocking better, g = −0.39)** and
+  unclear for expository text (BR19); in maths classrooms a preregistered RCT found a large gain
+  (RDHC20, with spacing built in). Productive failure: g = 0.36 for conceptual knowledge and
+  transfer, **g = −0.03 for procedural knowledge**, reversed for young learners (SK21). Mechanism:
+  each method works by a specific route (interleaving by contrast between similar categories;
+  productive failure by activating prior knowledge before instruction), so it helps only where that
+  route matters. Check the row before using the grade (matrix.md §1; A4 §1–2).
+- **Exposing question:** "Strong for *what* — which kind of material was it tested on, and is mine
+  the same kind?"
+- **Unit:** matrix.md §3 item 6; mechanisms A4 §1. Status: written (2026-12-04, S12e-rest; SK21 at
+  full text S12d, BR19 moderator numbers at abstract S11a, RDHC20 S12c).
+
+### M95 — If many famous teachers used a method, that adds up to strong evidence
+- **Why it feels true:** agreement across centuries and countries looks like many independent
+  replications; each name adds authority.
+- **Correction:** famous users are not independent tests. Each is a case with no comparison group,
+  picked because it succeeded (survivorship), with the method tangled up with the person (M61), and
+  long use shows a method is workable and feels right, not that it raises retention (M50). In the
+  matrix, the historical (B1), legendary (B3) and branded (B5) entries reach grade S only through a
+  mechanism that was tested separately in controlled studies (retrieval, spacing, worked examples,
+  self-explanation); their packages are graded T or M (matrix.md §3 items 2–3). Ten cases of a
+  method that was never compared to anything are still zero comparisons.
+- **Exposing question:** "How many of these users compared their method with something else and
+  measured the result later?"
+- **Unit:** matrix.md §3 items 2–3; logic from M50 (B1) and M61 (B3). Status: verified (2026-12-04,
+  S12e-rest: rests on M50 and M61, both verified at full text in S12a/S12b).
+
+### M96 — The best-known name for a method is the version with the evidence
+- **Why it feels true:** the famous name is the one textbooks, teacher training and videos use, so
+  it seems to point at the tested original.
+- **Correction:** names and evidence often belong to different things. The "Feynman Technique" is
+  Scott Young's 2011 method, only loosely based on Feynman, and its evidence comes from its parts
+  (self-explanation, teaching as generative learning), not from Feynman (M13; SY-FT11, SY-FT24).
+  "Herbart's five steps" are Rein's revision of Herbart's four, and neither version includes
+  retrieval or spacing (M52; RV1893). "Direct instruction" as critics use it (lecturing) is not
+  Engelmann's DI, whose evidence comes from constant learner responses and mastery checks (M59;
+  St18). Ask what was actually tested, under which name, and check that the version in front of you
+  has those parts.
+- **Exposing question:** "Which exact version was tested — and does the one I'm using contain the
+  parts that did the work?"
+- **Unit:** matrix.md §3; cases B1 §7, B2 §6, B5 §2. Status: verified (2026-12-04, S12e-rest: rests
+  on M52 + M59 verified at primaries/full text; M13 attribution `settled` at Young's own transcripts).
+
 ---
 
 ## Seeds awaiting their unit (full entries written in that unit's sprint)
-- (none — M15 written S8a)
-- M94 — A method graded "strong" works for every kind of material (owner: matrix.md §3 item 6; seed, S12e)
-- M95 — If many famous teachers used a method, that adds up to strong evidence (owner: matrix.md §3; seed, S12e)
-- M96 — The best-known name for a method is the version with the evidence (owner: matrix.md §3; seed, S12e)
+- (none — M94–M96 written S12e-rest)

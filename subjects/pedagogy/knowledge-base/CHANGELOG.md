@@ -145,3 +145,50 @@
 - [2026-11-16] S12c-rest (S12c done): B4a §5 adaptive-vs-fixed evidence extended — MMK16 (full text: adaptive > fixed expanding = fixed equal at 1 week; yoked control shows item/learner fit is the active part) + UZST21 (abstract: ~50k-learner RCT, ~69% longer retention vs random/difficulty baselines, more early dropout); SM-2 vs a fixed schedule still untested (`uncertain` kept, searched twice); grade line + Summary row updated. B4a §6 MN19 read to the end (no further data; note added). sources +MMK16, +UZST21 (220).
 - [2026-11-16] S12d (partial; B5 + Sung + Part A stragglers): B5 grades re-checked 8/8 (none changed). SK21 full text → A4 productive-failure row + B4b §4: procedural g −0.03; the 0.87 is a p-curve estimate (Egger ns, trim-and-fill added none; p-curve runs high under heterogeneity, VAWA16) — old "trim-and-fill, outdated" guess removed. B5 §7c: GFG01 abstract (motivation decline, subject-dependent), MPLV13 (motivation predicts growth, grades 5–10), GC16 full text; Mccrea grade reason updated. B5 §8 + M82 cite MMK16. Misconceptions: M68, M82, M85 → verified; index rows M66/M69/M70/M73 synced to their entries. sources +VAWA16, +MPLV13; SK21, GC16, GFG01, Gd89 rows updated (223 rows).
 - [2026-11-16] S12d-2 (S12d done): ladder pass — M74, M80, M81, M86 → verified (their sources already full text); M79 rewritten + verified (DHP19 full text gives DHP13's design: observational, 16 sections, one course; LB14 randomized: cold calling + web posting raised reading, not midterm; Car15 mixed); M76/M77/M83/M84 kept written with reason (KGF19, RD11 paywalled; SFD22 open copy is only an earlier conference deck). B5 §4: Cold Call learning evidence added (LB14, Car15 → `contested`, grade T for learning) + EW26 coaching scale-up null (secondary). B5 §7a: deep/shallow split sourced to Wil03 (EF26's citation). B5 §8a: Abdaal's 2011 study = KBa11 (video description). Audit J8/J10/J13/J26 wording rows updated from Sung's own videos (JS-CC, JS-IL). sources +DHP19, +LB14, +Car15, +EW26, +JS-CC, +JS-IL; DHP13, SFD22, Wil03, AA18, DGBWR23 rows updated (229 rows).
+- [2026-11-16 / 2026-12-04] S12e + S12e-rest (S12 done): new `matrix.md` — §1 view by A3 row (A4 mechanism + every Part B teacher naming the row, by grade), §2 cross-tab 61 rows × rows 1–8, §3 six patterns, §4 uses + two engine proposals (row 7 perceptual routine, row 6 calibration; pending the learner). Synthesis only, no new external claim. S12e-rest: cells spot-checked against B bodies — B5 §7 group fixed (Harvard serves rows 1 + 6 at S for the claim checked; Furst S added to row 3; Mccrea moved out of row 3; B5 Summary serves 2–4, 6 → 1–4, 6); split-grade count 30/61 (22 package < mechanism; 17 "T or M / S"). misconceptions M94 (written), M95, M96 (verified) full entries. Pointers to matrix.md in 00-map §0 and README-part-A.
+
+### S13 — Stage-2 exit: §0 surplus test + integrity audit (2026-12-04) → `stage-2✓`
+
+**§0 surplus test (expert / "why, not what" / edge-case, answered from mechanism + sources).**
+1. *Why does retrieval beat rereading although rereading feels better?* → storage vs retrieval
+   strength; fluency is retrieval strength, not storage (A1 §3, BB92/BB11; M2). ✓
+2. *Why is interleaving reversed for word lists but strongest for paintings?* → its gain comes from
+   contrast between similar categories; lists have no category to discriminate (A5 §2, A4 §1, BR19). ✓
+3. *How can productive failure work if cognitive load theory is right?* → different targets and
+   learners: PS-I helps conceptual knowledge (g 0.36) given prerequisites, not procedures (−0.03),
+   reversed for young learners (A4 §1, SK21 full text; M68). ✓
+4. *Why not plan with SK21's "true" g = 0.87?* → a p-curve estimate, which runs high under
+   heterogeneity (sources SK21/VAWA16; A4 §1). ✓
+5. *Why did Bloom's 2σ shrink?* → small, short, aligned-test studies; VanLehn's tutoring review
+   ≈0.79 for human tutors; ≈0.3 SD at scale (B2 §2, VL11; M15). ✓
+6. *Why do prequestions help only the questions asked (0.54 vs 0.04)?* → attention account: the
+   question marks what matters (A6 §5, SCA24). ✓
+7. *Why does generation do nothing for nonwords?* → nothing in memory to connect to (A6 §2, Be07
+   full text, .05). ✓
+8. *Why does adaptive spacing beat fixed expanding while expanding ≈ fixed?* → item/learner fit is
+   the active part, shown by a yoked control (B4a §5, MMK16 full text; M82). ✓
+9. *Why does a worked example help a novice and hurt an expert?* → expertise reversal: redundant
+   processing of what the schema already holds (B4b §2, KACS03; A5). ✓
+10. *Is "80% success" an optimum?* → Rosenshine's figure is correlational; Wi19's model optimum
+    moves with the noise model (85/82/75%) and was never tested on learners (B4b §1; M92). ✓
+11. *Can a CJ reliability of 0.9 be trusted?* → adaptive pairing inflates SSR, even random data
+    can exceed 0.8 (B5 §6, BW15; M86). ✓
+12. *Why are legends (Escalante, Jesuit schools) not evidence for their methods?* → cases without
+    comparison, survivorship, method tied to the person; only the separately tested mechanisms
+    reach S (matrix §3; M50, M61, M95). ✓
+**Result: 12/12 answered from mechanism with sources → §0 surplus test passed.**
+
+**Integrity audit (by script, S13).** 230 source IDs in `sources.md`; every source ID cited in the
+KB files resolves (0 dangling; the one non-matching token, "BF01", is a Bayes factor). Numeric-claim
+scan: 27 paragraphs with a number and no ID on the same block; 25 are titles, quoted myths,
+sub-bullets under a sourced lead line, or summary rows pointing to a sourced section; 2 fixed
+(A6 J14 line + SCA24; B4a §6 + MN19) → **0 unsourced claims found**. Misconceptions: 96 index
+rows = 96 entries, 0 seeds; 38 verified, 58 written (written = correction sourced at abstract level,
+full text not reachable; reasons in each entry and the Verify backlog). OS19 citation checked at
+OS19 full text: ref. 14 = Chen & Oakley, AERA 2019 (new row CO19, T3, not read) — B5 §3 updated.
+
+**Open, not gating** (stage-2✓ means "good enough to teach from now", protocol §0; the base stays
+living): (a) three engine proposals **pending the learner** — B4b §1 80% wording; matrix §4 row 7
+perceptual-classification routine; row 6 calibration practice; (b) Verify backlog rows carried as
+`living` (in-copyright books, paywalled papers; each claim already tagged `uncertain` or held at
+`written` in the KB); (c) assumptions to review (6)–(38) in the sprints hand-off history.

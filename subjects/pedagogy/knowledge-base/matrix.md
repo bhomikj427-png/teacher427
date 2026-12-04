@@ -4,6 +4,9 @@
 > copied from a Part A or Part B section that was already verified at Stage 2 (S11a–S12d); the
 > section is named in each row so a reader can go to the evidence. If this file and a source
 > section ever disagree, **the section wins** and this file is the bug.
+> S12e-rest (2026-12-04): cells spot-checked against B section bodies (B5 §7 group, Bjork,
+> Lemov/Sherrington/Woźniak/Rosenshine bracketed rows); B5 §7 fixed (Harvard rows 1 + 6, Furst
+> row 3, Mccrea row 6 only); split-grade count taken (§3 item 3).
 >
 > Grades (roster.md): **S** strong (replicated meta-analytic support) · **M** moderate · **T** thin
 > / observational · **X** debunked or myth-wrapped. A grade with "/" = *method or package / the
@@ -56,12 +59,12 @@ famous name: a high-grade *mechanism* is often wrapped in a lower-grade *package
   Avoid memorizing the statement without derivation or use.
 - **S:** Sweller CLT for novices (B4b §2) · Chi self-explanation (B4b §5) · Wieman active learning
   (B4b §8; Fre14, Des19) · Roediger/Karpicke/McDaniel and Dunlosky & Rawson (B4a §2–3) ·
-  Agarwal (B4b §11).
+  Agarwal (B4b §11) · Furst, one claim — prior knowledge (B5 §7a).
 - **M–S:** Mazur Peer Instruction (B4b §7) · Mayer & Fiorella (B4b §3) · Learning Scientists
   (B4b §12) · Rosenshine, secondary row (B4b §1).
 - **M:** Socrates' elenchus (B1 §1; refutation g ≈ 0.28 bias-adjusted) · Kapur productive failure
   (B4b §4) · Chi ICAP (B4b §5) · Willingham, Kirschner & Hendrick (B4b §9–10) · Young, Oakley,
-  Sung, Christodoulou, Boxer/Mccrea as translators (B5 §1–3, §6–7).
+  Sung, Christodoulou, Boxer as translators (B5 §1–3, §6, §7b).
 - **T–M:** Ausubel (B2 §4).
 - **T:** Confucius (B1 §2) · Jesuit *Ratio* (B1 §4) · Herbart (B1 §7) · Dewey (B1 §11;
   T–contested, guided inquiry M) · R. L. Moore (B1 §16; IBL M−) · Oxbridge tutorial (B2 §9) ·
@@ -92,10 +95,11 @@ famous name: a high-grade *mechanism* is often wrapped in a lower-grade *package
 ### Row 6 — Metacognitive (knowing how learning works; regulating it)
 - **Mechanism (A4 §2, A7):** teach the illusions explicitly + delayed self-tests that expose them;
   calibration practice — row confidence `uncertain` (A4 §2). Avoid trusting fluency.
-- **S:** Wieman — "learn more, feel less" (B4b §8; Des19).
+- **S:** Wieman — "learn more, feel less" (B4b §8; Des19) · Harvard, one claim — retrieval beats
+  rereading (B5 §7d).
 - **M–S:** Mazur (B4b §7).
 - **M:** Socrates (B1 §1) · Willingham, Kirschner & Hendrick (B4b §9–10) · Sung, Young, Oakley,
-  Abdaal/Frank, Furst/Mccrea, Christodoulou as translators (B5).
+  Abdaal/Frank, Mccrea, Christodoulou as translators (B5).
 - **T–M:** Pólya (B1 §15).
 - **T:** Confucius (B1 §2) · Feynman (B3 §1).
 
@@ -198,7 +202,7 @@ rows (§1, last block). Grade = the summary's *method / mechanism* grade.
 | Lemov | ● | | ○ | ● | | | | | | package T / components M–S | B5 §4 |
 | Sherrington | ● | | ○ | ● | | | | | | M–S / *WalkThrus* T | B5 §5 |
 | Christodoulou | ● | | ● | ● | | ● | | | | M / CJ M–S reliability | B5 §6 |
-| Furst · Boxer · Mccrea · Harvard | | ● | ● | ● | | ● | | | | Furst S, Boxer M, Mccrea M, Harvard S | B5 §7 |
+| Furst · Boxer · Mccrea · Harvard | ● | ● | ● | ● | | ● | | | | Furst S, Boxer M, Mccrea M, Harvard S | B5 §7 |
 | Abdaal · Frank | ● | | | | | ● | | | | M / own routines T | B5 §8 |
 
 Count check: 17 (B1) + 10 (B2) + 4 (B3) + 8 (B4a) + 14 (B4b) + 8 (B5) = **61 rows**, every
@@ -209,8 +213,8 @@ summary line in Part B appears once.
 ## 3. What the matrix shows (read across, not down)
 
 1. **Coverage is lopsided.** Rows 1, 3 and 4 have many S-graded entries; row 5 has three S
-   entries (two of them maths-specific or theory); row 6 has one (Wieman, on the
-   feeling-of-learning gap); **rows 7 and 8 have no S-graded teacher or method at all** — their
+   entries (two of them maths-specific or theory); row 6 has two (Wieman, on the
+   feeling-of-learning gap; Harvard, one translator claim); **rows 7 and 8 have no S-graded teacher or method at all** — their
    best mechanism (perceptual classification; staged motor practice) rests on Part A, not on any
    tested package. A learner who needs pattern recognition (reading schematics, waveforms) is
    working from the thinnest part of the evidence.
@@ -218,8 +222,10 @@ summary line in Part B appears once.
    is retrieval, spacing, worked examples → fading, self-explanation, interleaving, or frequent
    responses with feedback (A4 §1). Historical (B1), legendary (B3) and branded (B5) entries reach
    S only *through* those mechanisms (B1, B3, B5 patterns).
-3. **Package grade < mechanism grade, almost everywhere.** Many of the 61 rows carry a split grade
-   in the form "T or M package / S mechanism" (exact count to be taken in S12e-rest). The tested packages that reach S as a whole are
+3. **Package grade < mechanism grade, almost everywhere.** 30 of the 61 rows carry a split
+   ("/") grade; in 22 of them the package grade is below the mechanism grade, and in 17 the
+   form is "T or M package / S mechanism" (counted S12e-rest; the other 8 split rows are
+   translator / own-method or maths / general splits). The tested packages that reach S as a whole are
    few: DI (with COI), classroom quizzing, successive relearning, interleaved maths homework,
    active learning in STEM, and CLT's worked examples for novices.
 4. **The X grades are all famous numbers or slogans, not mechanisms:** 2σ (Bloom), 0.4–0.7

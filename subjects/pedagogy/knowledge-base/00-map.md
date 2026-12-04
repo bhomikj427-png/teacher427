@@ -1,7 +1,7 @@
 # Pedagogy — Knowledge Base Map (Layer 2)
 
 > Built per `../../../subject-research-protocol.md`. Work runs in sprints (`../sprints.md`).
-> **Stage status: `stage-1✓`** (Part A S1–S6, 2026-11-15; Part B B1–B5 + Sung audit S7a–S10b-2, completed 2026-11-16). Next: Stage 2 verification S11–S13 → `stage-2✓`.
+> **Stage status: `stage-2✓`** (2026-12-04, S13: §0 surplus test 12/12 + integrity audit — CHANGELOG S13). Earlier: `stage-1✓` 2026-11-16 (Part A S1–S6; Part B B1–B5 + Sung audit S7a–S10b-2); Stage 2 verification S11a–S12e. Next: S14 study-pack pilot.
 > Teaching gate = `stage-2✓` (no exception). Delivery once complete = study pack
 > (`study-pack-format.md` v1.2).
 
@@ -19,7 +19,7 @@
   sign-off first), never a direct edit.
 - **Files:** `sources.md` (tiered canon, IDs used everywhere) · `misconceptions.md` ·
   `roster.md` (Part B people) · `justin-sung-claims.md` (claim inventory → S10 audit) ·
-  `CHANGELOG.md`.
+  `matrix.md` (A3 row × Part B teacher/method × grade, S12e) · `CHANGELOG.md`.
 
 ## 1. Part A — units
 | Unit | Content | Anchor sources (IDs → `sources.md`) |

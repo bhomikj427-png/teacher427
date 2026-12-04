@@ -1,10 +1,10 @@
 # Pedagogy — Progress Log
 
 ## Session resume
-- Last session: 2026-11-16
-- Where we stopped: S12e partial (session 17) — matrix.md written (§1–4); open: M94–M96 entries, cell spot-check, CHANGELOG → S12e-rest
-- Recap: S0–S10b-2 done → stage-1✓ (Part A + Part B complete). Stage 2: S11a + S11b + S12a–S12d done (A1–A8 + B1–B5 verified; M1–M93); 229 source rows. Remaining before stage-2✓: S12e (A↔B matrix) + S13 (surplus test + integrity audit)
-- Next up: S12e-rest — read only the hand-off's "Read at start" list
+- Last session: 2026-12-04
+- Where we stopped: S13 done → **stage-2✓** (2026-12-04); S12e-rest done same session
+- Recap: S0–S10b-2 done → stage-1✓ (Part A + Part B complete). Stage 2: S11a + S11b + S12a–S12d done (A1–A8 + B1–B5 verified; M1–M93); 229 source rows. S12e (matrix) + S13 (surplus test 12/12, integrity audit) done 2026-12-04 → stage-2✓; M1–M96; 231 source rows
+- Next up: S14 study-pack pilot (learner present; also decide the 3 pending engine proposals)
 - Due for review today: none (no teaching yet — gate)
 
 ## Mastery ledger
@@ -291,3 +291,7 @@
 - [2026-11-16] S12c done (S12c-rest) · no SM-2-vs-fixed test exists; adaptive > fixed (MMK16 full text, UZST21) · S12d partial · SK21 0.87 is a p-curve estimate (Egger ns), procedural −0.03 · motivation ↔ achievement two-way across ages (GC16 full text, MPLV13) · M68/M82/M85 verified · 223 sources · next: S12d-2
 - [2026-11-16] S12d done (S12d-2) · cold calling: participation up in an observational study, learning null-to-mixed (LB14 randomized, Car15) · M74/M79/M80/M81/M86 verified · Sung confusion compass + encoding-bottleneck lines found at his videos · Abdaal 2011 study = KBa11 · Furst deep/shallow = Wil03 · 229 sources · milestone reached · next: S12e (matrix)
 - [2026-11-16] S12e partial · matrix.md written: by-row view (mechanism + graded teachers) + 61-row cross-tab + patterns · rows 7–8 (perceptual, motor) have no S-graded teacher or method · every X grade is a famous number, not a mechanism · M94–M96 seeded · operator stop · next: S12e-rest
+- [2026-12-04] S12e-rest start (auto-v2) · M94-M96 full entries, matrix spot-check, split-grade count, CHANGELOG, pointers; then S13
+- [2026-12-04] S12e done (S12e-rest) · M94-M96 full entries · matrix B5 §7 cells fixed against the body (Harvard rows 1+6, Furst row 3) · 30/61 split grades (17 "T or M package / S mechanism") · S12 done
+- [2026-12-04] S13 done · surplus test 12/12 answered from mechanism with sources · integrity: 230 source IDs, 0 dangling citations, 96/96 misconceptions indexed with entries, 0 seeds · OS19 ref 14 confirmed (Chen & Oakley, AERA 2019) · 3 engine proposals pending the learner · stage-2✓ · next: S14 study-pack pilot (learner present)
+- Last session: 2026-12-04 · stage-2✓ reached (S13) · next: S14 (study-pack pilot; needs the learner for sign-off)

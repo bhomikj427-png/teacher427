@@ -125,10 +125,12 @@ to Guida, Gobet et al. 2012 (chunks / long-term working memory in expertise). Th
 about *why the course is popular* (multimedia design), not whether it causes learning.
 
 **Best real-use test.**
-- *The course:* the one effectiveness study OS19 cites is a 2019 AERA conference paper (Chen &
-  Oakley, not a journal article): after LHTL, students "reported cramming less … spacing
-  repetitions more often" and scored "higher in the final proficiency test" — self-report plus one
-  outcome, design not given in OS19 → `uncertain`. Popularity is measured by enrolment and reviews
+- *The course:* the one effectiveness study OS19 cites is a 2019 AERA conference paper (CO19:
+  Chen & Oakley, "Redeveloping a MOOC to Be More Culturally Relevant: A Design-Based Approach",
+  Toronto; OS19 ref. 14, confirmed at OS19 full text S13; not a journal article): after LHTL, the
+  "experimental group" "reported cramming less … spacing repetitions more often" and scored
+  "higher in the final proficiency test" — self-report plus one outcome; comparison and sample
+  not given in OS19, paper itself not read → `uncertain`. Popularity is measured by enrolment and reviews
   — not learning (A8 §3 Q1).
 - *Diffuse mode:* the nearest testable claim is the **incubation effect** — setting a problem aside
   before trying again. SO09 meta-analysis (*Psychological Bulletin* 2009; abstract read): a
@@ -491,7 +493,7 @@ two overclaims (forgetting never "stops"; expanding gaps are not special).
 | Lemov | Cold Call, No Opt Out, Check for Understanding, At Bats | 1, 4 (3) | — / package **T** (observational), components **M–S**; Cold Call M for participation |
 | Sherrington | Rosenshine in four strands; *WalkThrus* | 1, 4 (3) | **M–S** (faithful; no correlational caveat) / *WalkThrus* **T** (untested) |
 | Christodoulou | *Seven Myths* (knowledge first); comparative judgement | 1, 3, 4; 6 | **M** (direction right, detail unchecked) / CJ **M–S** for reliability (VBDD19; adaptivity caveat BW15), untested for learning |
-| Furst · Boxer · Mccrea · Harvard | teacher-facing translation (prior knowledge; explicit-first; success → motivation; retrieval) | 2–4, 6 | Furst **S**, Boxer **M**, Mccrea **M**, Harvard **S** (one claim each); Harvard's own class comparisons T |
+| Furst · Boxer · Mccrea · Harvard | teacher-facing translation (prior knowledge; explicit-first; success → motivation; retrieval) | 1–4, 6 | Furst **S**, Boxer **M**, Mccrea **M**, Harvard **S** (one claim each); Harvard's own class comparisons T |
 | Abdaal · Frank | study-YouTube: active recall, spacing, interleaving | 1, 6 | **M** (core right; overclaims dropped: forgetting "stops", expanding gaps special, Pomodoro as learning, diffuse-mode walks) / own routines **T** |
 
 **Pattern (B5).** (1) Each practitioner wraps sound mechanisms (retrieval, spacing,
