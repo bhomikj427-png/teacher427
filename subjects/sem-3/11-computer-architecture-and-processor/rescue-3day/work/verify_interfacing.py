@@ -196,4 +196,13 @@ ok((1 << 12) == 0x1000 and (2 << 12) == 0x2000, "Mano 12-5 14-bit alternative 10
 t121 = [(0, 0x7F), (0x80, 0xFF), (0x100, 0x17F), (0x180, 0x1FF), (0x200, 0x3FF)]
 ok(all(t121[i][1] + 1 == t121[i + 1][0] for i in range(4)), "Mano Table 12-1 contiguous")
 
+# every hex range quoted above must appear in the frozen file
+from pathlib import Path
+txt = Path(__file__).resolve().parent.parent.joinpath("frozen", "D2-C-memory-interfacing.md").read_text(encoding="utf-8")
+for r in ["FC001H–FFFFFH", "FC000H–FFFFEH", "00001H–03FFFH", "00000H–03FFEH", "F8001H–FFFFFH", "F8000H–FFFFEH",
+          "00001H–0FFFFH", "00000H–0FFFEH", "F8001H–FBFFFH", "F8000H–FBFFEH", "FE001H–FFFFFH", "FE000H–FFFFEH",
+          "FC001H–FDFFFH", "FC000H–FDFFEH", "00001H–01FFFH", "00000H–01FFEH", "4C00–4FFF", "800C–800F",
+          "1E00–1FFF", "0F80–0FFF", "4400–47FF", "4800–4BFF", "0700–07FF"]:
+    ok(r in txt, f"range {r} not in frozen file")
+
 print(f"\n{checks} checks, {fails} failed")

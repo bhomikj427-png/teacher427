@@ -23,7 +23,7 @@ def present(text):
     for line in text.split("\n"):
         if line.strip().startswith("```"):
             fence = not fence
-        if not fence and LIST.match(line) and prev.strip() and not LIST.match(prev) and not prev.startswith((" ", "\t")):
+        if not fence and LIST.match(line) and prev.strip() and not LIST.match(prev):
             out.append("")
         out.append(line); prev = line
     t = "\n".join(out)

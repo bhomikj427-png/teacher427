@@ -90,6 +90,7 @@ Every register here is a DE register: D flip-flops sharing a clock, with LD (par
 | OUTR | 8 | Output register | holds output character |
 
   <span class="src">[ Mano Table 5-1; deck unit2 p.13]</span>
+
 - **AR and PC are 12 bits** because 4096 = 2¹² words need a 12-bit address. <span class="src">[ Mano §5-2; deck unit2 p.11]</span>
 - **SC** — 4-bit sequence counter; counts 0–15, decoded by a 4 × 16 decoder into timing signals T0–T15; can be incremented or cleared synchronously (e.g. D3T4: SC ← 0). <span class="src">[ Mano §5-4; deck unit2 p.21–22]</span>
 - **E** — 1-bit flip-flop, extended AC bit: receives the end carry-out of an addition in AC. <span class="src">[ Mano §5-2]</span>
@@ -390,6 +391,7 @@ Full-adder, half-adder, 4×1 and 2×1 MUX, XOR gate and shift register are DE pa
 | 1 | 1 | 1 | 1 | D = A | Transfer A |
 <span class="src">[ Mano Table 4-4; deck unit1 p.25]</span>
   (Y = 1 means all 1s = 1111 = 2's complement of 1, so A + 1111 = A − 1.) <span class="src">[ Mano §4-4]</span>
+
 - **Logic microoperations** — bit-wise operations on non-numeric data in registers; each bit treated as a binary variable. Symbols: ∨ = OR microoperation, ∧ = AND microoperation, bar/′ = complement; "+" in a microoperation = arithmetic plus, "+" in a control function = OR. <span class="src">[ Mano §4-5; deck unit1 p.26]</span>
 - **16 logic microoperations** (Mano Table 4-6), x → A, y → B: F0 = 0 (clear) · F1 = A ∧ B (AND) · F2 = A ∧ B′ · F3 = A (transfer A) · F4 = A′ ∧ B · F5 = B (transfer B) · F6 = A ⊕ B (XOR) · F7 = A ∨ B (OR) · F8 = (A ∨ B)′ (NOR) · F9 = (A ⊕ B)′ (XNOR) · F10 = B′ (complement B) · F11 = A ∨ B′ · F12 = A′ (complement A) · F13 = A′ ∨ B · F14 = (A ∧ B)′ (NAND) · F15 = all 1's (set). Most computers use only four — AND, OR, XOR, complement. <span class="src">[ Mano Tables 4-5, 4-6, §4-5]</span>
 - **One stage of logic circuit** — four gates (AND, OR, XOR, NOT on Aᵢ) into a 4×1 MUX, select S1 S0: 00 AND (E = A ∧ B), 01 OR (A ∨ B), 10 XOR (A ⊕ B), 11 complement (A′); repeated n times, select common to all stages. <span class="src">[ Mano Fig. 4-10]</span>
@@ -404,6 +406,7 @@ Full-adder, half-adder, 4×1 and 2×1 MUX, XOR gate and shift register are DE pa
 | Clear | A ← A ⊕ B | all 0s if A and B are equal (compare) |
 | Insert | A ← (A ∧ B) ∨ C | mask the field (AND), then OR the new value |
   Mano's truth-table example for each: A = 1010, B = 1100 → set 1110, complement 0110, selective-clear 0010, mask 1000. <span class="src">[ Mano §4-5]</span>
+
 - **Shift microoperations** — used for serial transfer and with arithmetic/logic operations. Shift-left: serial input enters the rightmost position; shift-right: it enters the leftmost position. What enters the serial input decides the type. <span class="src">[ Mano §4-6; deck unit1 p.29]</span>
   - **Logical shift** — 0 enters: R ← shl R, R ← shr R. <span class="src">[ Mano §4-6; deck unit1 p.30]</span>
   - **Circular shift (rotate)** — the bit shifted out re-enters at the other end: R ← cil R, R ← cir R. <span class="src">[ Mano §4-6; deck unit1 p.31]</span>
@@ -430,6 +433,7 @@ Full-adder, half-adder, 4×1 and 2×1 MUX, XOR gate and shift register are DE pa
 | 1 | 1 | × | × | × | F = shl A | Shift left A into F |
 <span class="src">[ deck unit1 p.32 (image read); Mano Table 4-8]</span>
   Note: this ordering differs from the stand-alone arithmetic circuit (Table 4-4 / deck p.25). The ALSU's arithmetic rows hold if its Y-MUX passes 0, B, B′, 1 for S1 S0 = 00, 01, 10, 11. Learn both tables as printed; for any ALSU question use the p.32 table. <span class="src">[ derived from deck p.32 rows, Y = F − A − Cin; recorded in progress log 2026-11]</span>
+
 - **Signed numbers (8 bits)**: signed-magnitude = sign bit + magnitude; 1's complement of a negative = invert all bits of the positive; 2's complement = 1's complement + 1. Range of n-bit 2's complement: −2ⁿ⁻¹ … +2ⁿ⁻¹ − 1 (8 bits: −128 … +127; 7 bits: −64 … +63). <span class="src">[ Mano §3-3]</span>
 - **2's complement add / subtract** — add the two numbers including sign bits, discard the carry out of the sign position; to subtract, take the 2's complement of the subtrahend and add. <span class="src">[ Mano §3-3]</span>
 - **Overflow (signed)** — can occur only when both numbers have the same sign. Detected when the **carry into the sign bit ≠ carry out of the sign bit** (XOR of the two carries = 1). For unsigned numbers the end carry shows overflow. <span class="src">[ Mano §3-3]</span>
