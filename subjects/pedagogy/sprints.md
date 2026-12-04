@@ -219,6 +219,10 @@ Open (S12e-rest): (a) write M94–M96 full entries (correction sources: BR19, SK
   Lemov ○ row 3); (c) count split-grade rows exactly and restore the number in §3 item 3;
   (d) CHANGELOG line for matrix.md; (e) pointer to matrix.md in 00-map / README-part-A;
   (f) Done-when check ("every B grade re-checked" was done in S12a–d; "matrix complete") → tick S12.
+Decisions made (2026-12-04, learner): the three engine proposals (B4b §1 80% wording; matrix §4
+  row 7 perceptual routine; row 6 calibration) are PENDING the learner — do not decide or edit the
+  engine; S13 lists them as open in its audit note; they do not gate stage-2✓. Goal of this run:
+  finish S12e-rest then S13 completely → stage-2✓.
 Decisions made: matrix is a pure synthesis file — section wins on any disagreement; a grade
   belongs to a method × A3-row pair (stated in §3 item 6).
 Assumptions to review (open): (6)–(36) as before. New: (37) frames ("all") are kept out of the
