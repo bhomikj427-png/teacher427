@@ -2,9 +2,9 @@
 
 ## Session resume
 - Last session: 2026-12-04
-- Where we stopped: S13 done → **stage-2✓** (2026-12-04); S12e-rest done same session
+- Where we stopped: chat files built 2026-12-04 (chat-pack/pedagogy-A-chat-v1.md, pedagogy-B-chat-v1.md; checker 221/0) — learner takes them on a trip; no teaching session logged yet
 - Recap: S0–S10b-2 done → stage-1✓ (Part A + Part B complete). Stage 2: S11a + S11b + S12a–S12d done (A1–A8 + B1–B5 verified; M1–M93); 229 source rows. S12e (matrix) + S13 (surplus test 12/12, integrity audit) done 2026-12-04 → stage-2✓; M1–M96; 230 source rows
-- Next up: learner asked (2026-12-04) for phone-usable pedagogy files for travel → chat-session files (chat-pack-template/TEMPLATE.md, ranked by importance, not exam odds) and/or S14 study-pack pilot; learner also decides the 3 pending engine proposals (sprints.md backlog)
+- Next up: on return, ask for the updated chat files' Progress tables (handoff copies) and fold what clicked into the mastery ledger only after a delayed recall probe; S14 study-pack pilot stays optional (learner chose chat files over reading levels); learner still decides the 3 pending engine proposals (sprints.md backlog)
 - Due for review today: none (no teaching yet — gate)
 
 ## Mastery ledger
@@ -296,3 +296,5 @@
 - [2026-11-16] S12e partial · matrix.md written: by-row view (mechanism + graded teachers) + 61-row cross-tab + patterns · rows 7–8 (perceptual, motor) have no S-graded teacher or method · every X grade is a famous number, not a mechanism · M94–M96 seeded · operator stop · next: S12e-rest
 - [2026-12-04] S12e done (S12e-rest) · M94-M96 full entries · matrix B5 §7 cells fixed against the body (Harvard rows 1+6, Furst row 3) · 30/61 split grades (17 "T or M package / S mechanism") · S12 done
 - [2026-12-04] S13 done · surplus test 12/12 answered from mechanism with sources · integrity: 230 source IDs, 0 dangling citations, 96/96 misconceptions indexed with entries, 0 seeds · OS19 ref 14 confirmed (Chen & Oakley, AERA 2019) · 3 engine proposals pending the learner · stage-2✓ · next: S14 study-pack pilot (learner present)
+- [2026-12-04] Learner (travel, low tokens): build chat files for all layers instead of study-pack reading levels → two files from chat-pack-template/TEMPLATE.md, adapted for a no-exam subject (ranked by importance; Claim | Evidence tables; bridges from own study life): chat-pack/pedagogy-A-chat-v1.md (A1–A8 + traps) and chat-pack/pedagogy-B-chat-v1.md (B1–B5 + matrix + Sung audit), plus chat-pack/verify_pedagogy_chat.py. Sources read this session: A1–A8, misconceptions (all 96 corrections), matrix, B1–B5 grade/use lines, Sung audit §1/§5. Sem-3 untouched (another agent working there).
+- [2026-12-04] Wrote chat-pack/pedagogy-A-chat-v1.md (trunk + Q1–Q14 over A1–A8, traps drill) and chat-pack/pedagogy-B-chat-v1.md (trunk + Q1–Q13 over B1–B5, matrix, Sung audit, traps drill); verify_pedagogy_chat.py: 221 checks, 0 failed (IDs vs sources.md, M-numbers vs misconceptions.md, every decimal/percent found in KB, template section order); checker shown to fail on injected fake ID/number/M-number. Removed one unsourced phrase from B before the run.
